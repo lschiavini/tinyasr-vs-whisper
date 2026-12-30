@@ -1,0 +1,5 @@
+Model,Substitutions,Deletions,Insertions,Errors,WER
+Whisper Large v3,17,4,7,28,1.21%
+TinyASR,27,7,6,40,1.74%
+Whisper Large v3 Turbo,12,5,186,203,8.81%
+Turbo excluding segment at 05:32,12,5,7,24,1.04%
