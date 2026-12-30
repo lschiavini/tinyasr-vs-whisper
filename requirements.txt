@@ -1,0 +1,7 @@
+beautifulsoup4==4.15.0
+jiwer==4.0.0
+rapidfuzz==4.0.1
+whisper-normalizer==1.1.1
+mlx-whisper==0.4.3
+mlx==0.33.0
+numpy==2.5.5
